@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buy Products — ReMat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;800&family=Poppins:wght@400;500;600;700;800&family=Sometype+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-buy">
+  <header class="site-header site-header--blue">
+    <nav class="site-nav container" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="buy.html" class="nav-link" aria-current="page">Buy</a></li>
+        <li><a href="sell.html" class="nav-link">Sell</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="buy-main">
+    <div class="container buy-inner">
+      <header class="buy-header reveal">
+        <h1 class="buy-title">BUY PRODUCTS</h1>
+        <p class="buy-subtitle">Check out available materials from our sellers</p>
+      </header>
+
+      <div class="buy-controls reveal">
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button type="button" class="filter-pill is-active" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-filter="Wood" aria-pressed="false">Wood</button>
+          <button type="button" class="filter-pill" data-filter="Cement" aria-pressed="false">Cement</button>
+          <button type="button" class="filter-pill" data-filter="Steel" aria-pressed="false">Steel</button>
+          <button type="button" class="filter-pill" data-filter="Tiles" aria-pressed="false">Tiles</button>
+        </div>
+
+        <label class="search-field" for="product-search">
+          <img
+            src="assets/icon-search.png"
+            alt=""
+            class="search-field__icon"
+            width="33"
+            height="26"
+            aria-hidden="true"
+          />
+          <input
+            type="search"
+            id="product-search"
+            class="search-field__input"
+            placeholder="Search products"
+            autocomplete="off"
+          />
+        </label>
+      </div>
+
+      <section class="product-grid" id="product-grid" aria-label="Available products">
+        <article class="product-card reveal" data-category="Wood" data-name="Wood">
+          <button type="button" class="product-card__media" aria-label="View Wood — Php 1234">
+            <img src="assets/wood.jpg" alt="Wood construction planks" class="product-card__img" />
+          </button>
+          <h2 class="product-card__title">Wood</h2>
+          <p class="product-card__price">Php 1234</p>
+        </article>
+
+        <article class="product-card reveal" data-category="Cement" data-name="Cement">
+          <button type="button" class="product-card__media" aria-label="View Cement — Php 1234">
+            <img src="assets/holcim-cement.png" alt="Holcim Portland cement bag" class="product-card__img product-card__img--contain" />
+          </button>
+          <h2 class="product-card__title">Cement</h2>
+          <p class="product-card__price">Php 1234</p>
+        </article>
+
+        <article class="product-card reveal" data-category="Steel" data-name="Steel">
+          <button type="button" class="product-card__media" aria-label="View Steel — Php1234">
+            <img src="assets/steeel.png" alt="Structural steel beams and pipes" class="product-card__img product-card__img--contain" />
+          </button>
+          <h2 class="product-card__title">Steel</h2>
+          <p class="product-card__price">Php1234</p>
+        </article>
+
+        <article class="product-card reveal" data-category="Tiles" data-name="Tiles">
+          <button type="button" class="product-card__media" aria-label="View Tiles — Php 1234">
+            <img src="assets/tiles.webp" alt="Ceramic and stone tiles stack" class="product-card__img product-card__img--contain" />
+          </button>
+          <h2 class="product-card__title">Tiles</h2>
+          <p class="product-card__price">Php 1234</p>
+        </article>
+      </section>
+
+      <nav class="pagination reveal" aria-label="Product pages">
+        <button type="button" class="page-btn is-active" data-page="1" aria-current="page">1</button>
+        <button type="button" class="page-btn" data-page="2">2</button>
+        <button type="button" class="page-btn" data-page="3">3</button>
+        <button type="button" class="page-btn page-btn--next" data-page="next">
+          <span>Next</span>
+          <img
+            src="assets/arrow-next-blue.svg"
+            alt=""
+            class="page-btn__arrow"
+            aria-hidden="true"
+          />
+        </button>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="photo-footer">
+    <div class="photo-footer__bg" aria-hidden="true">
+      <div class="photo-footer__gradient"></div>
+      <img src="assets/footer-construction.png" alt="" class="photo-footer__image" />
+    </div>
+    <div class="container photo-footer__inner">
+      <a href="index.html" class="photo-footer__brand" aria-label="ReMat Home">
+        <img
+          src="assets/logo-gear-white-shadow.svg"
+          alt="ReMat gear logo"
+          class="photo-footer__logo"
+          width="169"
+          height="133"
+        />
+        <span class="photo-footer__name">ReMat</span>
+      </a>
+
+      <div class="photo-footer__columns">
+        <div class="photo-footer__col">
+          <h2 class="photo-footer__heading">Address</h2>
+          <address class="photo-footer__text">
+            123 any street<br />
+            Any City, State<br />
+            Any Country<br />
+            (+63) 91 2123 1231
+          </address>
+        </div>
+
+        <div class="photo-footer__col">
+          <h2 class="photo-footer__heading">Social Media</h2>
+          <div class="social-links">
+            <a href="#facebook" class="social-link" aria-label="ReMat on Facebook">
+              <img src="assets/icon-facebook-updated.png" alt="Facebook" width="42" height="48" />
+            </a>
+            <a href="#instagram" class="social-link" aria-label="ReMat on Instagram">
+              <img src="assets/icon-instagram.png" alt="Instagram" width="50" height="48" />
+            </a>
+            <a href="#tiktok" class="social-link" aria-label="ReMat on TikTok">
+              <img src="assets/icon-tiktok.png" alt="TikTok" width="52" height="46" />
+            </a>
+          </div>
+        </div>
+
+        <div class="photo-footer__col">
+          <h2 class="photo-footer__heading">Email Us</h2>
+          <p class="photo-footer__text">
+            <a href="mailto:rematinquiry@gmail.com">rematinquiry@gmail.com</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="action-dialog" id="action-dialog" aria-labelledby="dialog-title">
+    <div class="action-dialog__content">
+      <div class="action-dialog__header">
+        <h2 class="action-dialog__title" id="dialog-title">ReMat</h2>
+        <button type="button" class="action-dialog__close" id="dialog-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <p class="action-dialog__body" id="dialog-body"></p>
+      <div class="action-dialog__footer">
+        <button type="button" class="action-dialog__ok" id="dialog-ok">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

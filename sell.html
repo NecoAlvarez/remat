@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sell Materials — ReMat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;800&family=Poppins:wght@400;500;600;700;800&family=Sometype+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-sell">
+  <header class="site-header site-header--blue">
+    <nav class="site-nav container" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="buy.html" class="nav-link">Buy</a></li>
+        <li><a href="sell.html" class="nav-link" aria-current="page">Sell</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="sell-page-main">
+    <div class="container sell-page-inner">
+      <section class="reminders-section" aria-labelledby="reminders-heading">
+        <h1 class="reminders-title reveal" id="reminders-heading">SELLING&nbsp;&nbsp;REMINDERS</h1>
+
+        <div class="reminders-grid">
+          <article class="reminder-card reveal">
+            <div class="reminder-card__media">
+              <img src="assets/sell-reminder-1.png" alt="Stored unused wood and surplus construction stock" />
+            </div>
+            <div class="reminder-card__body">
+              <p>
+                List only unused, good condition surplus materials. Upload clear photos showing actual quantities,
+                dimensions, and packaging so buyers know exactly what they're getting.
+              </p>
+            </div>
+          </article>
+
+          <article class="reminder-card reveal">
+            <div class="reminder-card__media">
+              <img src="assets/sell-reminder-2.png" alt="Measuring timber specs with a yellow tape measure" />
+            </div>
+            <div class="reminder-card__body">
+              <h2 class="reminder-card__heading">Order Window</h2>
+              <p>
+                New posts go through a quick spec and quality check before going live. Keep your items stored safely
+                on-site until a buyer confirms an order.
+              </p>
+            </div>
+          </article>
+
+          <article class="reminder-card reveal">
+            <div class="reminder-card__media">
+              <img src="assets/sell-reminder-3.png" alt="Heavy-duty construction delivery truck" />
+            </div>
+            <div class="reminder-card__body">
+              <h2 class="reminder-card__heading">Pickup &amp; Delivery Hours</h2>
+              <p>
+                8 AM – 5 PM, Monday to Saturday<br />
+                Coordinate direct site pickup or book Transportify with nearby buyers through geolocation matching.
+              </p>
+            </div>
+          </article>
+
+          <article class="reminder-card reveal">
+            <div class="reminder-card__media">
+              <img src="assets/sell-reminder-4.png" alt="Organized warehouse racks of surplus steel pipes" />
+            </div>
+            <div class="reminder-card__body">
+              <p>
+                Clearing out bulk project leftovers or slow-moving hardware stock?<br />
+                Price items 20–60% below retail to attract nearby buyers fast, and settle platform commissions easily
+                once your sale closes.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ready-sell-section" aria-labelledby="ready-sell-heading">
+        <div class="ready-sell-copy reveal">
+          <h2 class="ready-sell-title" id="ready-sell-heading">Ready to order?</h2>
+          <p class="ready-sell-subtitle">
+            Turn your leftover materials into recovered budget. Share what you have, how much is left, and where buyers
+            can pick it up.
+          </p>
+        </div>
+
+        <form class="seller-form-card reveal" id="seller-listing-form" novalidate>
+          <h2 class="seller-form-card__title">Seller Listing Form</h2>
+
+          <div class="seller-field">
+            <label class="seller-field__label" for="seller-email">Email Address</label>
+            <input
+              type="email"
+              id="seller-email"
+              name="email"
+              class="seller-field__input"
+              placeholder="Enter email address"
+              required
+            />
+          </div>
+
+          <div class="seller-field">
+            <label class="seller-field__label" for="seller-material">Material Specification</label>
+            <input
+              type="text"
+              id="seller-material"
+              name="material"
+              class="seller-field__input"
+              placeholder="Enter material name"
+              required
+            />
+          </div>
+
+          <div class="seller-field-row">
+            <div class="seller-field">
+              <label class="seller-field__label" for="seller-quantity">Quantity</label>
+              <input
+                type="text"
+                id="seller-quantity"
+                name="quantity"
+                class="seller-field__input"
+                placeholder="Enter quantity"
+                required
+              />
+            </div>
+
+            <div class="seller-field">
+              <label class="seller-field__label" for="seller-price">Price</label>
+              <input
+                type="text"
+                id="seller-price"
+                name="price"
+                class="seller-field__input"
+                placeholder="Enter price"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="seller-field">
+            <label class="seller-field__label" for="seller-delivery">Pickup &amp; Delivery Options</label>
+            <input
+              type="text"
+              id="seller-delivery"
+              name="delivery"
+              class="seller-field__input"
+              placeholder="(Site pickup, COD, or Transportify)"
+              required
+            />
+          </div>
+
+          <button type="submit" class="seller-submit-btn">Submit Listing</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="photo-footer">
+    <div class="photo-footer__bg" aria-hidden="true">
+      <div class="photo-footer__gradient"></div>
+      <img src="assets/footer-construction.png" alt="" class="photo-footer__image" />
+    </div>
+    <div class="container photo-footer__inner">
+      <a href="index.html" class="photo-footer__brand" aria-label="ReMat Home">
+        <img
+          src="assets/logo-gear-white-shadow.svg"
+          alt="ReMat gear logo"
+          class="photo-footer__logo"
+          width="169"
+          height="133"
+        />
+        <span class="photo-footer__name">ReMat</span>
+      </a>
+
+      <div class="photo-footer__columns">
+        <div class="photo-footer__col">
+          <h2 class="photo-footer__heading">Address</h2>
+          <address class="photo-footer__text">
+            123 any street<br />
+            Any City, State<br />
+            Any Country<br />
+            (+63) 91 2123 1231
+          </address>
+        </div>
+
+        <div class="photo-footer__col">
+          <h2 class="photo-footer__heading">Social Media</h2>
+          <div class="social-links">
+            <a href="#facebook" class="social-link" aria-label="ReMat on Facebook">
+              <img src="assets/icon-facebook-updated.png" alt="Facebook" width="42" height="48" />
+            </a>
+            <a href="#instagram" class="social-link" aria-label="ReMat on Instagram">
+              <img src="assets/icon-instagram.png" alt="Instagram" width="50" height="48" />
+            </a>
+            <a href="#tiktok" class="social-link" aria-label="ReMat on TikTok">
+              <img src="assets/icon-tiktok.png" alt="TikTok" width="52" height="46" />
+            </a>
+          </div>
+        </div>
+
+        <div class="photo-footer__col">
+          <h2 class="photo-footer__heading">Email Us</h2>
+          <p class="photo-footer__text">
+            <a href="mailto:rematinquiry@gmail.com">rematinquiry@gmail.com</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="action-dialog" id="action-dialog" aria-labelledby="dialog-title">
+    <div class="action-dialog__content">
+      <div class="action-dialog__header">
+        <h2 class="action-dialog__title" id="dialog-title">ReMat</h2>
+        <button type="button" class="action-dialog__close" id="dialog-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <p class="action-dialog__body" id="dialog-body"></p>
+      <div class="action-dialog__footer">
+        <button type="button" class="action-dialog__ok" id="dialog-ok">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

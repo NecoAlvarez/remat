@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReMat — Surplus Construction Materials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;800&family=Poppins:wght@400;500;600;700;800&family=Sometype+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-home">
+  <header class="site-header site-header--light" id="home">
+    <nav class="site-nav container" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+        <li><a href="buy.html" class="nav-link">Buy</a></li>
+        <li><a href="sell.html" class="nav-link">Sell</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section blueprint-dots" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <a href="index.html" class="brand-lockup" aria-label="ReMat Home">
+            <img
+              src="assets/logo-gear.png"
+              alt="ReMat gear logo"
+              class="brand-logo"
+              width="96"
+              height="88"
+            />
+            <span class="brand-name">ReMat</span>
+          </a>
+
+          <h1 class="hero-heading reveal" id="hero-heading">
+            Don’t Let Good<br />
+            Materials Go to Waste.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            Buy and sell surplus construction materials and give<br />
+            them a second chance to build something great.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="buy.html" class="btn btn-explore">
+              Explore Materials
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img
+            src="assets/hero-tools-house.png"
+            alt=""
+            class="hero-visual__img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="home-section" id="featured-products" aria-labelledby="featured-heading">
+      <div class="container home-section-inner">
+        <header class="section-header reveal">
+          <h2 class="section-title" id="featured-heading">FEATURED PRODUCTS</h2>
+          <p class="section-subtitle">Check out available materials from our sellers</p>
+        </header>
+
+        <div class="card-grid card-grid--featured">
+          <article class="material-card reveal" data-product="Wood">
+            <h3 class="material-card__label">Wood</h3>
+            <button
+              type="button"
+              class="material-card__box material-card__box--bordered"
+              aria-label="View featured Wood products"
+            >
+              <img src="assets/wood.jpg" alt="Wood construction planks" class="material-card__img" />
+            </button>
+          </article>
+
+          <article class="material-card reveal" data-product="Cement">
+            <h3 class="material-card__label">Cement</h3>
+            <button
+              type="button"
+              class="material-card__box material-card__box--bordered"
+              aria-label="View featured Cement products"
+            >
+              <img src="assets/holcim-cement.png" alt="Holcim Portland cement bag" class="material-card__img material-card__img--contain" />
+            </button>
+          </article>
+
+          <article class="material-card reveal" data-product="Steel">
+            <h3 class="material-card__label">Steel</h3>
+            <button
+              type="button"
+              class="material-card__box material-card__box--bordered"
+              aria-label="View featured Steel products"
+            >
+              <img src="assets/steeel.png" alt="Structural steel beams and pipes" class="material-card__img material-card__img--contain" />
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse Categories Section -->
+    <section class="home-section home-section--categories" id="browse-categories" aria-labelledby="categories-heading">
+      <div class="container home-section-inner">
+        <header class="section-header reveal">
+          <h2 class="section-title" id="categories-heading">BROWSE CATEGORIES</h2>
+          <p class="section-subtitle">Find the materials you need all in one piece.</p>
+        </header>
+
+        <div class="card-grid card-grid--categories">
+          <article class="material-card reveal" data-category="Cement">
+            <h3 class="material-card__label">Masonry &amp; Wall Materials</h3>
+            <button
+              type="button"
+              class="material-card__box"
+              aria-label="Browse Masonry & Wall Materials"
+            >
+              <img src="assets/cat-masonry.png" alt="Construction worker plastering a masonry wall" class="material-card__img" />
+            </button>
+          </article>
+
+          <article class="material-card reveal" data-category="Steel">
+            <h3 class="material-card__label">Structural &amp; Framing Materials</h3>
+            <button
+              type="button"
+              class="material-card__box"
+              aria-label="Browse Structural & Framing Materials"
+            >
+              <img src="assets/cat-structural.png" alt="Construction worker tying steel rebar framing" class="material-card__img" />
+            </button>
+          </article>
+
+          <article class="material-card reveal" data-category="Tiles">
+            <h3 class="material-card__label">Roofing, Cladding &amp; Finishes</h3>
+            <button
+              type="button"
+              class="material-card__box"
+              aria-label="Browse Roofing, Cladding & Finishes"
+            >
+              <img src="assets/cat-roofing.png" alt="Worker installing metal roofing cladding" class="material-card__img" />
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sell CTA & Home Footer Section -->
+    <section class="sell-cta-section blueprint-dots" id="sell" aria-labelledby="sell-heading">
+      <div class="container sell-cta-inner">
+        <div class="sell-cta-copy reveal">
+          <h2 class="sell-heading" id="sell-heading">Have Extra Materials?</h2>
+          <p class="sell-subtitle">
+            Don’t let unused materials go to waste. List them on ReMat and find someone who needs them.
+          </p>
+          <div class="sell-actions">
+            <a href="sell.html" class="btn btn-selling">
+              <span class="btn-selling__text">Start Selling</span>
+              <img
+                src="assets/arrow-right.svg"
+                alt=""
+                class="btn-selling__arrow"
+                aria-hidden="true"
+              />
+            </a>
+          </div>
+        </div>
+
+        <footer class="home-footer reveal">
+          <a href="index.html" class="home-footer__brand" aria-label="ReMat Home">
+            <img
+              src="assets/logo-gear-white.svg"
+              alt="ReMat gear logo"
+              class="home-footer__logo"
+              width="96"
+              height="88"
+            />
+            <span class="home-footer__name">ReMat</span>
+          </a>
+          <p class="home-footer__copy">2026 ReMat . All rights reserved</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
